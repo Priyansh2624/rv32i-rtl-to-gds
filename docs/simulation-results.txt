@@ -1,0 +1,307 @@
+========== Building and running P1 ==========
+WARNING: rtl/imem.v:16: $readmemh(programs/p1_array_sum.hex): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile build/p1_rv32i.vcd opened for output.
+
+==========================================
+       RV32I PROGRAM VERIFICATION
+==========================================
+x0 : PASS  expected=00000000 actual=00000000
+x1 : PASS  expected=00000000 actual=00000000
+x2 : PASS  expected=00000000 actual=00000000
+x3 : PASS  expected=00000000 actual=00000000
+x4 : PASS  expected=00000000 actual=00000000
+x5 : PASS  expected=00000028 actual=00000028
+x6 : PASS  expected=0000000b actual=0000000b
+x7 : PASS  expected=00000000 actual=00000000
+x8 : PASS  expected=0000000a actual=0000000a
+x9 : PASS  expected=00000000 actual=00000000
+x10 : PASS  expected=00000037 actual=00000037
+x11 : PASS  expected=00000000 actual=00000000
+x12 : PASS  expected=00000000 actual=00000000
+x13 : PASS  expected=00000000 actual=00000000
+x14 : PASS  expected=00000000 actual=00000000
+x15 : PASS  expected=00000000 actual=00000000
+x16 : PASS  expected=00000000 actual=00000000
+x17 : PASS  expected=00000000 actual=00000000
+x18 : PASS  expected=00000000 actual=00000000
+x19 : PASS  expected=00000000 actual=00000000
+x20 : PASS  expected=00000000 actual=00000000
+x21 : PASS  expected=00000000 actual=00000000
+x22 : PASS  expected=00000000 actual=00000000
+x23 : PASS  expected=00000000 actual=00000000
+x24 : PASS  expected=00000000 actual=00000000
+x25 : PASS  expected=00000000 actual=00000000
+x26 : PASS  expected=00000000 actual=00000000
+x27 : PASS  expected=00000000 actual=00000000
+x28 : PASS  expected=00000000 actual=00000000
+x29 : PASS  expected=00000000 actual=00000000
+x30 : PASS  expected=00000000 actual=00000000
+x31 : PASS  expected=00000000 actual=00000000
+MEM[00000000] : PASS  expected=00000001 actual=00000001
+MEM[00000004] : PASS  expected=00000002 actual=00000002
+MEM[00000008] : PASS  expected=00000003 actual=00000003
+MEM[0000000c] : PASS  expected=00000004 actual=00000004
+MEM[00000010] : PASS  expected=00000005 actual=00000005
+MEM[00000014] : PASS  expected=00000006 actual=00000006
+MEM[00000018] : PASS  expected=00000007 actual=00000007
+MEM[0000001c] : PASS  expected=00000008 actual=00000008
+MEM[00000020] : PASS  expected=00000009 actual=00000009
+MEM[00000024] : PASS  expected=0000000a actual=0000000a
+MEM[00000028] : PASS  expected=00000000 actual=00000000
+MEM[0000002c] : PASS  expected=00000000 actual=00000000
+MEM[00000030] : PASS  expected=00000000 actual=00000000
+MEM[00000034] : PASS  expected=00000000 actual=00000000
+MEM[00000038] : PASS  expected=00000000 actual=00000000
+MEM[0000003c] : PASS  expected=00000000 actual=00000000
+
+==========================================
+              FINAL SUMMARY
+==========================================
+Cycles executed : 108
+Checks passed   : 48
+Checks failed   : 0
+==========================================
+RESULT: PASS
+========== Building and running P2 ==========
+WARNING: rtl/imem.v:16: $readmemh(programs/p2_gcd.hex): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile build/p2_rv32i.vcd opened for output.
+
+==========================================
+       RV32I PROGRAM VERIFICATION
+==========================================
+x0 : PASS  expected=00000000 actual=00000000
+x1 : PASS  expected=00000000 actual=00000000
+x2 : PASS  expected=00000000 actual=00000000
+x3 : PASS  expected=00000000 actual=00000000
+x4 : PASS  expected=00000000 actual=00000000
+x5 : PASS  expected=00000015 actual=00000015
+x6 : PASS  expected=00000015 actual=00000015
+x7 : PASS  expected=00000000 actual=00000000
+x8 : PASS  expected=00000000 actual=00000000
+x9 : PASS  expected=00000000 actual=00000000
+x10 : PASS  expected=00000015 actual=00000015
+x11 : PASS  expected=00000000 actual=00000000
+x12 : PASS  expected=00000000 actual=00000000
+x13 : PASS  expected=00000000 actual=00000000
+x14 : PASS  expected=00000000 actual=00000000
+x15 : PASS  expected=00000000 actual=00000000
+x16 : PASS  expected=00000000 actual=00000000
+x17 : PASS  expected=00000000 actual=00000000
+x18 : PASS  expected=00000000 actual=00000000
+x19 : PASS  expected=00000000 actual=00000000
+x20 : PASS  expected=00000000 actual=00000000
+x21 : PASS  expected=00000000 actual=00000000
+x22 : PASS  expected=00000000 actual=00000000
+x23 : PASS  expected=00000000 actual=00000000
+x24 : PASS  expected=00000000 actual=00000000
+x25 : PASS  expected=00000000 actual=00000000
+x26 : PASS  expected=00000000 actual=00000000
+x27 : PASS  expected=00000000 actual=00000000
+x28 : PASS  expected=00000000 actual=00000000
+x29 : PASS  expected=00000000 actual=00000000
+x30 : PASS  expected=00000000 actual=00000000
+x31 : PASS  expected=00000000 actual=00000000
+MEM[00000000] : PASS  expected=00000000 actual=00000000
+MEM[00000004] : PASS  expected=00000000 actual=00000000
+MEM[00000008] : PASS  expected=00000000 actual=00000000
+MEM[0000000c] : PASS  expected=00000000 actual=00000000
+MEM[00000010] : PASS  expected=00000000 actual=00000000
+MEM[00000014] : PASS  expected=00000000 actual=00000000
+MEM[00000018] : PASS  expected=00000000 actual=00000000
+MEM[0000001c] : PASS  expected=00000000 actual=00000000
+MEM[00000020] : PASS  expected=00000000 actual=00000000
+MEM[00000024] : PASS  expected=00000000 actual=00000000
+MEM[00000028] : PASS  expected=00000000 actual=00000000
+MEM[0000002c] : PASS  expected=00000000 actual=00000000
+MEM[00000030] : PASS  expected=00000000 actual=00000000
+MEM[00000034] : PASS  expected=00000000 actual=00000000
+MEM[00000038] : PASS  expected=00000000 actual=00000000
+MEM[0000003c] : PASS  expected=00000000 actual=00000000
+
+==========================================
+              FINAL SUMMARY
+==========================================
+Cycles executed : 58
+Checks passed   : 48
+Checks failed   : 0
+==========================================
+RESULT: PASS
+========== Building and running P3 ==========
+WARNING: rtl/imem.v:16: $readmemh(programs/p3_fibonacci.hex): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile build/p3_rv32i.vcd opened for output.
+
+==========================================
+       RV32I PROGRAM VERIFICATION
+==========================================
+x0 : PASS  expected=00000000 actual=00000000
+x1 : PASS  expected=00000000 actual=00000000
+x2 : PASS  expected=00000000 actual=00000000
+x3 : PASS  expected=00000000 actual=00000000
+x4 : PASS  expected=00000000 actual=00000000
+x5 : PASS  expected=0000007c actual=0000007c
+x6 : PASS  expected=00000262 actual=00000262
+x7 : PASS  expected=000003db actual=000003db
+x8 : PASS  expected=00000000 actual=00000000
+x9 : PASS  expected=000003db actual=000003db
+x10 : PASS  expected=0000000f actual=0000000f
+x11 : PASS  expected=00000000 actual=00000000
+x12 : PASS  expected=00000000 actual=00000000
+x13 : PASS  expected=00000000 actual=00000000
+x14 : PASS  expected=00000000 actual=00000000
+x15 : PASS  expected=00000000 actual=00000000
+x16 : PASS  expected=00000000 actual=00000000
+x17 : PASS  expected=00000000 actual=00000000
+x18 : PASS  expected=00000000 actual=00000000
+x19 : PASS  expected=00000000 actual=00000000
+x20 : PASS  expected=00000000 actual=00000000
+x21 : PASS  expected=00000000 actual=00000000
+x22 : PASS  expected=00000000 actual=00000000
+x23 : PASS  expected=00000000 actual=00000000
+x24 : PASS  expected=00000000 actual=00000000
+x25 : PASS  expected=00000000 actual=00000000
+x26 : PASS  expected=00000000 actual=00000000
+x27 : PASS  expected=00000000 actual=00000000
+x28 : PASS  expected=00000000 actual=00000000
+x29 : PASS  expected=00000000 actual=00000000
+x30 : PASS  expected=00000000 actual=00000000
+x31 : PASS  expected=00000000 actual=00000000
+MEM[00000040] : PASS  expected=00000000 actual=00000000
+MEM[00000044] : PASS  expected=00000001 actual=00000001
+MEM[00000048] : PASS  expected=00000001 actual=00000001
+MEM[0000004c] : PASS  expected=00000002 actual=00000002
+MEM[00000050] : PASS  expected=00000003 actual=00000003
+MEM[00000054] : PASS  expected=00000005 actual=00000005
+MEM[00000058] : PASS  expected=00000008 actual=00000008
+MEM[0000005c] : PASS  expected=0000000d actual=0000000d
+MEM[00000060] : PASS  expected=00000015 actual=00000015
+MEM[00000064] : PASS  expected=00000022 actual=00000022
+MEM[00000068] : PASS  expected=00000037 actual=00000037
+MEM[0000006c] : PASS  expected=00000059 actual=00000059
+MEM[00000070] : PASS  expected=00000090 actual=00000090
+MEM[00000074] : PASS  expected=000000e9 actual=000000e9
+MEM[00000078] : PASS  expected=00000179 actual=00000179
+
+==========================================
+              FINAL SUMMARY
+==========================================
+Cycles executed : 112
+Checks passed   : 47
+Checks failed   : 0
+==========================================
+RESULT: PASS
+========== Building and running P4 ==========
+WARNING: rtl/imem.v:16: $readmemh(programs/p4_memcpy.hex): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile build/p4_rv32i.vcd opened for output.
+
+==========================================
+       RV32I PROGRAM VERIFICATION
+==========================================
+x0 : PASS  expected=00000000 actual=00000000
+x1 : PASS  expected=00000000 actual=00000000
+x2 : PASS  expected=00000000 actual=00000000
+x3 : PASS  expected=00000000 actual=00000000
+x4 : PASS  expected=00000000 actual=00000000
+x5 : PASS  expected=0000000d actual=0000000d
+x6 : PASS  expected=0000010d actual=0000010d
+x7 : PASS  expected=00000000 actual=00000000
+x8 : PASS  expected=000000cc actual=000000cc
+x9 : PASS  expected=00000100 actual=00000100
+x10 : PASS  expected=00000000 actual=00000000
+x11 : PASS  expected=ffffffd4 actual=ffffffd4
+x12 : PASS  expected=000000d4 actual=000000d4
+x13 : PASS  expected=00000000 actual=00000000
+x14 : PASS  expected=00000000 actual=00000000
+x15 : PASS  expected=00000000 actual=00000000
+x16 : PASS  expected=00000000 actual=00000000
+x17 : PASS  expected=00000000 actual=00000000
+x18 : PASS  expected=00000000 actual=00000000
+x19 : PASS  expected=00000000 actual=00000000
+x20 : PASS  expected=00000000 actual=00000000
+x21 : PASS  expected=00000000 actual=00000000
+x22 : PASS  expected=00000000 actual=00000000
+x23 : PASS  expected=00000000 actual=00000000
+x24 : PASS  expected=00000000 actual=00000000
+x25 : PASS  expected=00000000 actual=00000000
+x26 : PASS  expected=00000000 actual=00000000
+x27 : PASS  expected=00000000 actual=00000000
+x28 : PASS  expected=00000000 actual=00000000
+x29 : PASS  expected=00000000 actual=00000000
+x30 : PASS  expected=00000000 actual=00000000
+x31 : PASS  expected=00000000 actual=00000000
+MEM[00000000] : PASS  expected=a1b2c3d4 actual=a1b2c3d4
+MEM[00000004] : PASS  expected=11223344 actual=11223344
+MEM[00000008] : PASS  expected=55667788 actual=55667788
+MEM[0000000c] : PASS  expected=99aabbcc actual=99aabbcc
+MEM[00000010] : PASS  expected=00000000 actual=00000000
+MEM[00000014] : PASS  expected=00000000 actual=00000000
+MEM[00000018] : PASS  expected=00000000 actual=00000000
+MEM[0000001c] : PASS  expected=00000000 actual=00000000
+MEM[00000020] : PASS  expected=00000000 actual=00000000
+MEM[00000024] : PASS  expected=00000000 actual=00000000
+MEM[00000028] : PASS  expected=00000000 actual=00000000
+MEM[0000002c] : PASS  expected=00000000 actual=00000000
+MEM[00000030] : PASS  expected=00000000 actual=00000000
+MEM[00000034] : PASS  expected=00000000 actual=00000000
+MEM[00000038] : PASS  expected=00000000 actual=00000000
+MEM[0000003c] : PASS  expected=00000000 actual=00000000
+MEM[00000040] : PASS  expected=00000000 actual=00000000
+MEM[00000044] : PASS  expected=00000000 actual=00000000
+MEM[00000048] : PASS  expected=00000000 actual=00000000
+MEM[0000004c] : PASS  expected=00000000 actual=00000000
+MEM[00000050] : PASS  expected=00000000 actual=00000000
+MEM[00000054] : PASS  expected=00000000 actual=00000000
+MEM[00000058] : PASS  expected=00000000 actual=00000000
+MEM[0000005c] : PASS  expected=00000000 actual=00000000
+MEM[00000060] : PASS  expected=00000000 actual=00000000
+MEM[00000064] : PASS  expected=00000000 actual=00000000
+MEM[00000068] : PASS  expected=00000000 actual=00000000
+MEM[0000006c] : PASS  expected=00000000 actual=00000000
+MEM[00000070] : PASS  expected=00000000 actual=00000000
+MEM[00000074] : PASS  expected=00000000 actual=00000000
+MEM[00000078] : PASS  expected=00000000 actual=00000000
+MEM[0000007c] : PASS  expected=00000000 actual=00000000
+MEM[00000080] : PASS  expected=00000000 actual=00000000
+MEM[00000084] : PASS  expected=00000000 actual=00000000
+MEM[00000088] : PASS  expected=00000000 actual=00000000
+MEM[0000008c] : PASS  expected=00000000 actual=00000000
+MEM[00000090] : PASS  expected=00000000 actual=00000000
+MEM[00000094] : PASS  expected=00000000 actual=00000000
+MEM[00000098] : PASS  expected=00000000 actual=00000000
+MEM[0000009c] : PASS  expected=00000000 actual=00000000
+MEM[000000a0] : PASS  expected=00000000 actual=00000000
+MEM[000000a4] : PASS  expected=00000000 actual=00000000
+MEM[000000a8] : PASS  expected=00000000 actual=00000000
+MEM[000000ac] : PASS  expected=00000000 actual=00000000
+MEM[000000b0] : PASS  expected=00000000 actual=00000000
+MEM[000000b4] : PASS  expected=00000000 actual=00000000
+MEM[000000b8] : PASS  expected=00000000 actual=00000000
+MEM[000000bc] : PASS  expected=00000000 actual=00000000
+MEM[000000c0] : PASS  expected=00000000 actual=00000000
+MEM[000000c4] : PASS  expected=00000000 actual=00000000
+MEM[000000c8] : PASS  expected=00000000 actual=00000000
+MEM[000000cc] : PASS  expected=00000000 actual=00000000
+MEM[000000d0] : PASS  expected=00000000 actual=00000000
+MEM[000000d4] : PASS  expected=00000000 actual=00000000
+MEM[000000d8] : PASS  expected=00000000 actual=00000000
+MEM[000000dc] : PASS  expected=00000000 actual=00000000
+MEM[000000e0] : PASS  expected=00000000 actual=00000000
+MEM[000000e4] : PASS  expected=00000000 actual=00000000
+MEM[000000e8] : PASS  expected=00000000 actual=00000000
+MEM[000000ec] : PASS  expected=00000000 actual=00000000
+MEM[000000f0] : PASS  expected=00000000 actual=00000000
+MEM[000000f4] : PASS  expected=00000000 actual=00000000
+MEM[000000f8] : PASS  expected=00000000 actual=00000000
+MEM[000000fc] : PASS  expected=00000000 actual=00000000
+MEM[00000100] : PASS  expected=a1b2c3d4 actual=a1b2c3d4
+MEM[00000104] : PASS  expected=11223344 actual=11223344
+MEM[00000108] : PASS  expected=55667788 actual=55667788
+MEM[0000010c] : PASS  expected=000000cc actual=000000cc
+
+==========================================
+              FINAL SUMMARY
+==========================================
+Cycles executed : 98
+Checks passed   : 100
+Checks failed   : 0
+==========================================
+RESULT: PASS
