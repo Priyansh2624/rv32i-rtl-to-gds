@@ -1,6 +1,6 @@
 # Verification evidence
 
-[Project overview](../README.md) · [Full simulation-results.txt](simulation.log) · [Self-checking testbench](../testbench/tb_rv32i.v)
+[Project overview](../README.md) · [Full simulation log](simulation-results.txt) · [Self-checking testbench](../testbench/tb_rv32i.v)
 
 ## Static checks
 
