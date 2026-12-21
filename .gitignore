@@ -1,5 +1,0 @@
-build/
-runs/
-*.vvp
-*.vcd
-simulation.log
