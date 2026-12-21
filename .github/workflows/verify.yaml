@@ -24,3 +24,7 @@ jobs:
           path: |
             simulation.log
             build/*.vcd
+
+  physical_design:
+    needs: [lint, simulation]
+    uses: ./.github/workflows/gds.yaml

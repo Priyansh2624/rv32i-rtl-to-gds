@@ -1,0 +1,45 @@
+name: RV32I physical design
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  sky130:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install LibreLane launcher
+        run: python -m pip install librelane==3.0.19
+      - name: Build RV32I core on SKY130A
+        shell: bash
+        run: |
+          set -eo pipefail
+          python -m librelane --docker-no-tty --dockerized --pdk sky130A --jobs 2 config.json 2>&1 | tee librelane.log
+      - name: Check final layout
+        run: |
+          find runs -type f -ipath '*/final/*.gds' -size +0c | grep .
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rv32i-reports
+          path: |
+            librelane.log
+            runs/**/*.log
+            runs/**/*.rpt
+            runs/**/metrics.*
+            runs/**/resolved.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rv32i-layout
+          if-no-files-found: warn
+          path: |
+            runs/**/final/**
+            runs/**/*floorplan*/*.odb
+            runs/**/*placement*/*.odb
+            runs/**/*cts*/*.odb
+            runs/**/*routing*/*.odb

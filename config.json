@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "rv32i_core",
+  "VERILOG_FILES": [
+    "dir::rtl/adder.v",
+    "dir::rtl/alu.v",
+    "dir::rtl/alu_decoder.v",
+    "dir::rtl/branch_unit.v",
+    "dir::rtl/control_unit.v",
+    "dir::rtl/imm_gen.v",
+    "dir::rtl/lsu.v",
+    "dir::rtl/mux2.v",
+    "dir::rtl/mux4.v",
+    "dir::rtl/next_pc.v",
+    "dir::rtl/pc.v",
+    "dir::rtl/regfile.v",
+    "dir::rtl/rv32i_core.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::rtl"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 100,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 45
+}
