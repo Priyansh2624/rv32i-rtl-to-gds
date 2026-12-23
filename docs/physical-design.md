@@ -38,11 +38,6 @@ The nine reported corners show zero setup and hold violations. All nine also rep
 
 At nominal interconnect, typical process, 25 °C and 1.80 V, the post-route power estimate is 1.121667 mW. Treat this as a tool estimate. No measured workload power is established.
 
-## What to investigate
-
-1. The worst reported setup path runs from `imem_rdata[24]` to `dmem_wdata[4]`. The run used fallback SDC constraints with a 20 ns input delay. Define realistic external instruction and data memory budgets for placement and signoff. Review register-to-register setup coverage because the summary shows N/A for that column. This run does not establish maximum system frequency.
-2. In `55-openroad-stapostpnr/max_ss_100C_1v60/checks.rpt`, inspect the loads on `clkbuf_0_clk/X` (0.289751 pF against 0.200000 pF) and `fanout962/X`. Trace the driver of `_05295_/A1` (2.304292 ns slew against 0.750000 ns). Check fanout and routing before changing buffer sizing or splitting loads.
-3. Repeat post-route checks across all corners after repairs. Confirm DRC, LVS and antenna counts remain zero. The green workflow status alone does not certify electrical closure.
 
 ## Source files
 
