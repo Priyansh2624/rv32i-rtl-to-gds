@@ -16,22 +16,13 @@ module tb_arith_core;
         .rst(rst)
     );
 
-
-    // =====================================================
     // Clock
-    // =====================================================
-
     initial begin
         clk = 1'b0;
 
         forever #5 clk = ~clk;
     end
-
-
-    // =====================================================
     // Expected register values
-    // =====================================================
-
     initial begin
 
         for (i = 0; i < 32; i = i + 1)
@@ -72,11 +63,7 @@ module tb_arith_core;
 
     end
 
-
-    // =====================================================
     // Test
-    // =====================================================
-
     initial begin
 
         pass_count = 0;
@@ -94,9 +81,7 @@ module tb_arith_core;
         #180;
 
         $display("");
-        $display("==========================================");
         $display("       ARITH CORE REGISTER CHECK");
-        $display("==========================================");
 
         for (i = 0; i < 32; i = i + 1) begin
 
@@ -126,13 +111,8 @@ module tb_arith_core;
             end
 
         end
-
-        $display("");
-        $display("==========================================");
         $display("PASS = %0d", pass_count);
         $display("FAIL = %0d", fail_count);
-        $display("==========================================");
-
         $finish;
 
     end
