@@ -21,28 +21,9 @@ This Verilog processor executes integer instructions in a single cycle using sep
 
 The physical top is `rv32i_core`. It contains the program counter, instruction decoder, 32-register file, immediate generator, ALU, branch logic and load/store unit. The simulation wrapper connects two 4 KiB memories. Both memories sit outside the hardened core and must return read data within the instruction cycle.
 
-```mermaid
-flowchart TD
-    IM["External instruction memory"] -->|Instruction| DEC[Decode and immediate generation]
-    PC[Program counter] -->|Address| IM
-    DEC --> RF[Register file]
-    RF --> ALU[Operand muxes and ALU]
-    DEC -->|Immediate| ALU
-    RF --> BR[Branch comparison]
-    BR --> NEXT[Next PC]
-    ALU -->|Jump target| NEXT
-    PC --> NEXT
-    NEXT --> PC
-    ALU --> LSU[Load and store unit]
-    RF -->|Store value| LSU
-    LSU -->|Address and byte writes| DM["External data memory"]
-    DM -->|Read data| LSU
-    LSU --> WB[Write-back mux]
-    ALU --> WB
-    WB --> RF
-```
+![rv32i datapath](images/datapath.png)
 
-The diagram shows the main data paths. The write-back mux also accepts the immediate and PC + 4. The active-high synchronous reset clears the PC and registers. Register x0 always reads zero.
+The diagram shows the main data path. The write-back mux also accepts the immediate and PC + 4. The active-high synchronous reset clears the PC and registers. Register x0 always reads zero.
 
 [Read the architecture notes](docs/architecture.md) for instruction groups, interfaces and the load-to-add example.
 
